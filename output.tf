@@ -16,3 +16,8 @@ output "secret_key" {
   value = var.secret_key
   sensitive = true
 }
+
+output "password_user1" {
+  value = var.password_user1
+  sensitive = true
+}

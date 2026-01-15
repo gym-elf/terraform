@@ -4,7 +4,7 @@ resource "selectel_vpc_project_v2" "project1" {
 
 resource "selectel_iam_serviceuser_v1" "user1" {
   name     = "user1"
-  password = "t+X.JL,RHvZ^@A8V_Z]8"
+  password = var.password_user1
 
   role {
     role_name   = "member"

@@ -19,3 +19,9 @@ variable "secret_key" {
   type        = string
   sensitive   = true
 }
+
+variable "password_user1" {
+  description = "Password for the service user"
+  type        = string
+  sensitive   = true
+}
