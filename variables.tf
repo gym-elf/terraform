@@ -25,3 +25,32 @@ variable "password_user1" {
   type        = string
   sensitive   = true
 }
+
+variable "flavors" {
+  description = "Map of flavors"
+  type = map(object({
+    vcpus = number
+    ram   = number
+    disk  = number
+  }))
+  
+  default = {
+    flavor_littles = {
+      vcpus = 1
+      ram   = 1024
+      disk  = 5
+    },
+    
+    flavor_middle = {
+      vcpus = 2
+      ram   = 2048
+      disk  = 10
+    },
+    
+    flavor_biggest = {
+      vcpus = 4
+      ram   = 8192
+      disk  = 15
+    }
+  }
+}

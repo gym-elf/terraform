@@ -29,3 +29,12 @@ provider  "selectel" {
     password    = var.password
     auth_url    = "https://cloud.api.selcloud.ru/identity/v3/"
 }
+
+provider "openstack" {
+  auth_url    = "https://cloud.api.selcloud.ru/identity/v3"
+  domain_name = "519084"
+  tenant_id   = selectel_vpc_project_v2.project1.id
+  user_name   = var.login
+  password    = var.password
+  region      = "ru-7"
+}
